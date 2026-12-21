@@ -1,0 +1,265 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #080a0c;
+    color: #f4f6f8;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+}
+
+/* Deep tactical steel cutting-mat desk surface */
+.workbench-surface {
+  background-color: #080a0c;
+  background-image:
+    radial-gradient(ellipse 75% 48% at 50% -4%, rgba(251, 146, 60, 0.1), transparent 60%),
+    radial-gradient(ellipse 65% 45% at 50% 108%, rgba(30, 41, 59, 0.45), transparent 65%),
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+}
+
+/* Machined brushed-aluminum & anodized steel chassis */
+.chassis-plate {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0) 24%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.012) 0px,
+      rgba(255, 255, 255, 0.012) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    linear-gradient(180deg, #252b31 0%, #171b20 48%, #121519 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.7),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.05),
+    0 32px 64px -18px rgba(0, 0, 0, 0.9),
+    0 12px 24px -10px rgba(0, 0, 0, 0.65);
+}
+
+/* Beveled smoked-glass display recess */
+.lcd-well {
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, 0.045) 0%, rgba(255, 255, 255, 0) 38%),
+    linear-gradient(180deg, #07090b 0%, #0d1216 100%);
+  box-shadow:
+    inset 0 3px 14px rgba(0, 0, 0, 0.92),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.06),
+    0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Metallic mechanical key switch lip */
+.key-switch {
+  background: linear-gradient(180deg, #20262d 0%, #15191e 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.09),
+    0 4px 0 #0a0d10,
+    0 8px 18px -6px rgba(0, 0, 0, 0.7);
+}
+.key-switch:hover:not(:disabled) {
+  background: linear-gradient(180deg, #283038 0%, #191f25 100%);
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 5px 0 #0a0d10,
+    0 12px 22px -6px rgba(0, 0, 0, 0.8);
+}
+.key-switch:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 2px 0 #0a0d10,
+    0 4px 10px -4px rgba(0, 0, 0, 0.7);
+}
+
+/* Subtle metallic hazard engraving */
+.hazard-strip {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #f59e0b 0px,
+    #f59e0b 7px,
+    #111418 7px,
+    #111418 14px
+  );
+}
+
+/* LED subtle numeric bloom */
+.led-glow-amber {
+  text-shadow: 0 0 18px rgba(245, 158, 11, 0.5), 0 0 6px rgba(251, 191, 36, 0.35);
+}
+.led-glow-red {
+  text-shadow: 0 0 22px rgba(239, 68, 68, 0.72), 0 0 8px rgba(248, 113, 113, 0.55);
+}
+.led-glow-sky {
+  text-shadow: 0 0 20px rgba(56, 189, 248, 0.65), 0 0 8px rgba(125, 211, 252, 0.45);
+}
+
+/* Frost overlay state when timer is frozen */
+.chassis-frozen {
+  box-shadow:
+    inset 0 0 0 1px rgba(56, 189, 248, 0.6),
+    0 0 44px -10px rgba(56, 189, 248, 0.42),
+    0 32px 64px -18px rgba(0, 0, 0, 0.9);
+}
+
+/* Scorched post-explosion chassis rim */
+.chassis-exploded {
+  box-shadow:
+    inset 0 0 0 1px rgba(239, 68, 68, 0.65),
+    inset 0 0 80px rgba(220, 38, 38, 0.2),
+    0 0 56px -12px rgba(249, 115, 22, 0.5),
+    0 32px 64px -18px rgba(0, 0, 0, 0.95);
+}
+
+/* Safe defused mint-emerald chassis aura */
+.chassis-safe {
+  box-shadow:
+    inset 0 0 0 1px rgba(52, 211, 153, 0.55),
+    inset 0 0 60px rgba(16, 185, 129, 0.14),
+    0 0 48px -12px rgba(16, 185, 129, 0.42),
+    0 32px 64px -18px rgba(0, 0, 0, 0.9);
+}
+
+@keyframes bomb-deploy {
+  0% { opacity: 0; transform: translate3d(0, 16px, 0) scale(0.985); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes beacon-pulse {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+
+@keyframes steam-wisp {
+  0% { opacity: 0; transform: translate3d(0, 0, 0) scale(0.6); }
+  30% { opacity: 0.35; }
+  100% { opacity: 0; transform: translate3d(var(--sx, -24px), -34px, 0) scale(1.9); }
+}
+
+/* High-impact explosion shake (multi-axis recoil) */
+@keyframes shake-detonate {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg) scale(1); }
+  6% { transform: translate3d(-18px, 12px, 0) rotate(-1.5deg) scale(1.015); }
+  12% { transform: translate3d(20px, -14px, 0) rotate(1.6deg) scale(1.012); }
+  19% { transform: translate3d(-16px, -10px, 0) rotate(-1.2deg) scale(1.008); }
+  27% { transform: translate3d(15px, 11px, 0) rotate(1.1deg) scale(1.005); }
+  36% { transform: translate3d(-12px, 7px, 0) rotate(-0.8deg); }
+  46% { transform: translate3d(10px, -6px, 0) rotate(0.6deg); }
+  57% { transform: translate3d(-7px, 4px, 0) rotate(-0.4deg); }
+  68% { transform: translate3d(5px, -3px, 0) rotate(0.25deg); }
+  80% { transform: translate3d(-3px, 2px, 0) rotate(-0.15deg); }
+  90% { transform: translate3d(2px, -1px, 0); }
+  100% { transform: translate3d(0, 0, 0) rotate(0deg) scale(1); }
+}
+
+@keyframes shake-soft {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  25% { transform: translate3d(-5px, 2px, 0); }
+  50% { transform: translate3d(5px, -2px, 0); }
+  75% { transform: translate3d(-3px, 1px, 0); }
+}
+
+@keyframes blast-screen-flash {
+  0% { opacity: 0.96; }
+  12% { opacity: 0.85; }
+  35% { opacity: 0.42; }
+  100% { opacity: 0; }
+}
+
+@keyframes wire-tension {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  33% { transform: translate3d(0, -1px, 0); }
+  66% { transform: translate3d(0, 1px, 0); }
+}
+
+@keyframes spark-fly {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--tx), var(--ty), 0) scale(0.15);
+  }
+}
+
+@keyframes pop-in {
+  0% { opacity: 0; transform: translate3d(0, 10px, 0) scale(0.985); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+.animate-bomb-deploy {
+  animation: bomb-deploy 280ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-beacon-pulse {
+  animation: beacon-pulse 420ms ease-in-out infinite;
+}
+
+.animate-steam-wisp {
+  animation: steam-wisp 1400ms ease-out infinite;
+}
+
+.animate-shake-detonate {
+  animation: shake-detonate 760ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-shake-soft {
+  animation: shake-soft 240ms ease-out;
+}
+
+.animate-blast-screen-flash {
+  animation: blast-screen-flash 850ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-wire-tension {
+  animation: wire-tension 160ms linear infinite;
+}
+
+.animate-spark-fly {
+  animation: spark-fly 460ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pop-in {
+  animation: pop-in 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-shake-detonate,
+  .animate-shake-soft,
+  .animate-blast-screen-flash,
+  .animate-wire-tension,
+  .animate-spark-fly,
+  .animate-pop-in,
+  .animate-bomb-deploy,
+  .animate-beacon-pulse,
+  .animate-steam-wisp {
+    animation: none !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  header,
+  .print\:hidden {
+    display: none !important;
+  }
+  .certificate-print-area {
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Cắt Bom E-Commerce",
+  "description": "Mini game gỡ bom trắc nghiệm Digital Markets & E-Commerce với cơ chế cắt dây trực quan, đồng hồ đếm ngược và sổ tay ôn tập.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
